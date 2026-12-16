@@ -43,6 +43,17 @@
       "version": "1.0",
       "url": "https://raw.githubusercontent.com/gamegiarebsn/VH/main/872410-romance-of-the-three-kingdoms-xiv/pack.zip",
       "updatedAt": "2026-12-15T19:07:01.181Z"
+    },
+    {
+      "id": "2842800",
+      "name": "Dream of Corpse Lady-Mộng thi cơ",
+      "team": "Revolt",
+      "sourceName": "Game BSN",
+      "note": "",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2842800/f40e0723ef447af535605f1f327a7241004481c8/header.jpg",
+      "version": "1.0",
+      "url": "https://github.com/gamegiarebsn/VH/releases/download/game-2842800/pack.zip",
+      "updatedAt": "2026-12-16T10:25:53.576Z"
     }
   ],
   "buyUrlOverrides": {}
