@@ -82,11 +82,11 @@
       "name": "Ancestors: The Humankind Odyssey",
       "team": "Revolt",
       "sourceName": "Game BSN",
-      "note": "Bản fix UE5 Locres v3 + Pak v11 (Steam mới)",
+      "note": "Việt hóa UE5 Steam mới — Game Giá Rẻ BSN",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/536270/header.jpg",
-      "version": "1.3",
+      "version": "1.4",
       "url": "https://raw.githubusercontent.com/gamegiarebsn/VH/main/536270-ancestors-the-humankind-odyssey/pack.zip",
-      "updatedAt": "2026-12-24T19:50:39.538Z"
+      "updatedAt": "2026-12-24T19:59:58.523Z"
     }
   ],
   "buyUrlOverrides": {}
