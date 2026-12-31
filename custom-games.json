@@ -95,9 +95,9 @@
       "sourceName": "Game BSN",
       "note": "Bản fix tương thích Patch #18 (v0.8.076, build 27513619) - Giữ bật Pixel Font để hiển thị đủ dấu Tiếng Việt",
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2289750/595b7df498d33497078f1172311868cdee43ec5f/header.jpg?t=1779786206",
-      "version": "1.1",
+      "version": "1.2",
       "url": "https://github.com/gamegiarebsn/VH/releases/download/game-2289750/pack.zip",
-      "updatedAt": "2026-12-31T11:32:55.410Z"
+      "updatedAt": "2026-12-31T11:37:07.544Z"
     }
   ],
   "buyUrlOverrides": {}
